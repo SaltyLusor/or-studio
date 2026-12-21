@@ -706,7 +706,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // Format: Jahr, Monat (0-11), Tag, Stunde, Minute
 // Beispiel: 15. Juni 2027 um 18:00 Uhr
 
-const eventDate = new Date(2027, 7, 18, 18, 0, 0).getTime();
+const eventDate = new Date(2027, 1, 11, 18, 0, 0).getTime();
 
 const countdown = document.getElementById("countdown");
 
